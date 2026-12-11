@@ -1,0 +1,25 @@
+{
+  "default_user": "hejiazheng@citics.com",
+  "users": {
+    "hejiazheng@citics.com": {
+      "description": "严格还原真实 Trace 权限：无 102690091.IB、境外项目及客户营收权限",
+      "denied_bond_codes": [
+        "102690091.IB"
+      ],
+      "denied_issuer_keywords": [
+        "香港"
+      ],
+      "denied_product_types": [
+        "SALES_FLOW_OVERSEAS"
+      ],
+      "allow_client_scale_revenue": false
+    },
+    "admin@citics.com": {
+      "description": "全权限测试账号：可查客户规模营收，供扩展场景测试",
+      "denied_bond_codes": [],
+      "denied_issuer_keywords": [],
+      "denied_product_types": [],
+      "allow_client_scale_revenue": true
+    }
+  }
+}

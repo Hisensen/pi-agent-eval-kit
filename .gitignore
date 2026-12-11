@@ -1,0 +1,21 @@
+# 密钥与环境配置（严格禁止提交）
+.env
+**/.env
+*.key
+
+# 公司原始真实 Trace 与本地汇报材料（不纳入代码库）
+20261207134801-564a1923_entries.jsonl
+*.pptx
+*.pdf
+Pi_Agent_*.html
+调研/
+
+# 运行时产生的本地会话与评测报告
+mock_pi_agent/agents/*/users/*/sessions/
+eval_system/reports/
+
+# 系统与 Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
